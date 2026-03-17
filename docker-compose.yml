@@ -1,0 +1,19 @@
+services:
+  yolo_app:
+    build: .
+    privileged: true
+    network_mode: "host"
+    environment:
+      - DISPLAY=:0
+      - QT_X11_NO_MITSHM=1
+      - INFLUX_URL=http://localhost:8086
+      - INFLUX_TOKEN=your_token_here
+      - INFLUX_ORG=your_org_here
+      - INFLUX_BUCKET=hospital_flow
+    volumes:
+      - .:/app
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - /dev:/dev
+    ports:
+      - "8000:8000"
+      - "8086:8086"

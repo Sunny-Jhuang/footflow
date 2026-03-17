@@ -1,0 +1,461 @@
+2026-03-16 11:42:35,275 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 11:42:35,277 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 11:42:35,277 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 11:42:35,293 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 11:42:35,998 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 11:42:36,025 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 11:42:36,110 [INFO] YOLOv8 預熱完成
+2026-03-16 11:43:03,240 [INFO] 錄影開始：/app/recordings/rec_20260316_114303.mp4
+2026-03-16 11:43:06,651 [INFO] 錄影停止
+2026-03-16 11:43:06,849 [INFO] 錄影執行緒結束
+2026-03-16 11:43:40,994 [INFO] API /start
+2026-03-16 11:43:43,136 [INFO] 計數重設完成
+2026-03-16 11:44:16,870 [INFO] API /stop
+2026-03-16 12:04:05,865 [INFO] API /start
+2026-03-16 12:04:05,911 [INFO] 計數重設完成
+2026-03-16 12:04:14,246 [INFO] ID 1: IN  total_in=1
+2026-03-16 12:04:42,254 [INFO] ID 18: IN  total_in=2
+2026-03-16 12:04:57,537 [INFO] ID 29: IN  total_in=3
+2026-03-16 12:05:10,440 [INFO] ID 29: IN  total_in=4
+2026-03-16 12:05:16,866 [INFO] ID 29: OUT total_out=1
+2026-03-16 12:05:55,651 [INFO] API /reset
+2026-03-16 12:05:55,676 [INFO] 計數重設完成
+2026-03-16 12:06:05,254 [INFO] API /stop
+2026-03-16 12:51:37,214 [INFO] 程式結束
+2026-03-16 12:51:46,140 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 12:51:46,142 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 12:51:46,143 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 12:51:46,158 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 12:51:46,860 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 12:51:46,888 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 12:51:46,992 [INFO] YOLOv8 預熱完成
+2026-03-16 12:51:47,414 [INFO] 程式結束
+2026-03-16 12:52:02,345 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 12:52:02,347 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 12:52:02,347 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 12:52:02,363 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 12:52:03,063 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 12:52:03,091 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 12:52:03,190 [INFO] YOLOv8 預熱完成
+2026-03-16 12:52:03,620 [INFO] 程式結束
+2026-03-16 13:23:12,428 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:23:12,430 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:23:12,430 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:23:12,448 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:23:13,152 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:23:13,180 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:23:13,284 [INFO] YOLOv8 預熱完成
+2026-03-16 13:23:43,894 [INFO] 程式結束
+2026-03-16 13:27:43,167 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:27:43,168 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:27:43,169 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:27:53,900 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:27:53,902 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:27:53,902 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:27:53,928 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:27:54,641 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:27:54,677 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:27:54,811 [INFO] YOLOv8 預熱完成
+2026-03-16 13:29:34,090 [INFO] API /start
+2026-03-16 13:30:01,691 [INFO] 計數重設完成
+2026-03-16 13:30:11,188 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:30:11,190 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:30:11,190 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:30:11,205 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:30:11,913 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:30:11,943 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:30:12,032 [INFO] YOLOv8 預熱完成
+2026-03-16 13:30:33,928 [INFO] API /start
+2026-03-16 13:30:34,100 [INFO] 計數重設完成
+2026-03-16 13:32:02,079 [INFO] ID 5: IN  total_in=1
+2026-03-16 13:32:48,523 [INFO] ID 20: OUT total_out=1
+2026-03-16 13:33:33,905 [INFO] ID 25: OUT total_out=2
+2026-03-16 13:33:51,605 [INFO] ID 26: IN  total_in=2
+2026-03-16 13:33:53,981 [INFO] ID 26: OUT total_out=3
+2026-03-16 13:34:39,629 [INFO] 程式結束
+2026-03-16 13:46:59,646 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:46:59,648 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:46:59,648 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:46:59,662 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:47:00,369 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:47:00,398 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:47:00,485 [INFO] YOLOv8 預熱完成
+2026-03-16 13:47:54,868 [INFO] API /start
+2026-03-16 13:48:36,940 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:48:36,942 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:48:36,942 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:48:36,958 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:48:37,667 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:48:37,699 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:48:37,783 [INFO] YOLOv8 預熱完成
+2026-03-16 13:48:54,912 [INFO] API /start
+2026-03-16 13:49:25,438 [INFO] API /stop
+2026-03-16 13:49:33,847 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:49:33,848 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:49:33,849 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:49:33,863 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:49:34,567 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:49:34,599 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:49:34,689 [INFO] YOLOv8 預熱完成
+2026-03-16 13:49:52,245 [INFO] API /start
+2026-03-16 13:49:52,423 [INFO] 計數重設完成
+2026-03-16 13:50:32,951 [INFO] ID 5: IN  total_in=1
+2026-03-16 13:50:44,070 [INFO] ID 7: IN  total_in=2
+2026-03-16 13:51:01,222 [INFO] ID 7: IN  total_in=3
+2026-03-16 13:51:10,173 [INFO] ID 12: IN  total_in=4
+2026-03-16 13:51:39,596 [INFO] ID 12: IN  total_in=5
+2026-03-16 13:51:41,621 [INFO] ID 12: OUT total_out=1
+2026-03-16 13:52:08,426 [INFO] API /stop
+2026-03-16 13:52:19,370 [INFO] API /reset
+2026-03-16 13:52:19,391 [INFO] 計數重設完成
+2026-03-16 13:52:25,994 [INFO] 程式結束
+2026-03-16 13:56:44,712 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:56:44,714 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:56:44,714 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:56:44,733 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:56:45,436 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:56:45,464 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:56:45,559 [INFO] YOLOv8 預熱完成
+2026-03-16 13:57:12,336 [INFO] API /start
+2026-03-16 13:57:29,103 [INFO] API /stop
+2026-03-16 13:57:58,701 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:57:58,703 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:57:58,703 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:57:58,718 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:57:59,426 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:57:59,455 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:57:59,547 [INFO] YOLOv8 預熱完成
+2026-03-16 13:58:00,948 [INFO] 程式結束
+2026-03-16 13:58:11,951 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 13:58:11,953 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 13:58:11,953 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 13:58:11,967 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 13:58:12,668 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 13:58:12,696 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 13:58:12,784 [INFO] YOLOv8 預熱完成
+2026-03-16 13:58:14,184 [INFO] 程式結束
+2026-03-16 14:03:08,404 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:03:08,406 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:03:08,406 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:03:08,425 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:03:08,470 [INFO] Qt 事件佇列已清空
+2026-03-16 14:03:09,174 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:03:09,201 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:03:09,315 [INFO] YOLOv8 預熱完成
+2026-03-16 14:03:11,697 [INFO] 程式結束
+2026-03-16 14:03:22,335 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:03:22,336 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:03:22,337 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:03:22,351 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:03:22,396 [INFO] Qt 事件佇列已清空
+2026-03-16 14:03:23,094 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:03:23,122 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:03:23,213 [INFO] YOLOv8 預熱完成
+2026-03-16 14:03:25,598 [INFO] 程式結束
+2026-03-16 14:15:42,126 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:15:42,128 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:15:42,128 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:15:42,144 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:15:42,190 [INFO] Qt 事件佇列已清空
+2026-03-16 14:15:42,892 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:15:42,920 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:15:43,011 [INFO] YOLOv8 預熱完成
+2026-03-16 14:15:43,436 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.42s
+2026-03-16 14:15:43,448 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.44s
+2026-03-16 14:15:43,483 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.47s
+2026-03-16 14:15:43,522 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.51s
+2026-03-16 14:15:43,554 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.54s
+2026-03-16 14:15:43,585 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.57s
+2026-03-16 14:15:43,615 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.60s
+2026-03-16 14:15:43,647 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.64s
+2026-03-16 14:15:43,683 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.67s
+2026-03-16 14:15:43,714 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.70s
+2026-03-16 14:15:43,746 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.73s
+2026-03-16 14:15:43,778 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.77s
+2026-03-16 14:15:43,813 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.80s
+2026-03-16 14:15:43,846 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.83s
+2026-03-16 14:15:43,876 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.86s
+2026-03-16 14:15:43,908 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.90s
+2026-03-16 14:15:43,940 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.93s
+2026-03-16 14:15:43,977 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.97s
+2026-03-16 14:15:44,009 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.00s
+2026-03-16 14:15:44,041 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.03s
+2026-03-16 14:15:44,072 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.06s
+2026-03-16 14:15:44,105 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.09s
+2026-03-16 14:15:44,141 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.13s
+2026-03-16 14:15:44,175 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.16s
+2026-03-16 14:15:44,206 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.19s
+2026-03-16 14:15:44,238 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.23s
+2026-03-16 14:15:44,270 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.26s
+2026-03-16 14:15:44,306 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.29s
+2026-03-16 14:15:44,339 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.33s
+2026-03-16 14:15:44,372 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.36s
+2026-03-16 14:15:44,406 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.39s
+2026-03-16 14:15:44,438 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.43s
+2026-03-16 14:15:44,470 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.46s
+2026-03-16 14:15:44,503 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.49s
+2026-03-16 14:15:44,534 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.52s
+2026-03-16 14:15:44,565 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.55s
+2026-03-16 14:15:44,598 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.59s
+2026-03-16 14:15:44,636 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.62s
+2026-03-16 14:15:44,667 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.66s
+2026-03-16 14:15:44,697 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.69s
+2026-03-16 14:15:44,729 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.72s
+2026-03-16 14:15:44,762 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.75s
+2026-03-16 14:15:44,802 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.79s
+2026-03-16 14:15:44,831 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.82s
+2026-03-16 14:15:44,863 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.85s
+2026-03-16 14:15:44,913 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.90s
+2026-03-16 14:15:44,926 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.91s
+2026-03-16 14:15:44,967 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.96s
+2026-03-16 14:15:44,997 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.99s
+2026-03-16 14:15:45,030 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.02s
+2026-03-16 14:15:45,063 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.05s
+2026-03-16 14:15:45,092 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.08s
+2026-03-16 14:15:45,131 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.12s
+2026-03-16 14:15:45,161 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.15s
+2026-03-16 14:15:45,196 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.18s
+2026-03-16 14:15:45,229 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.22s
+2026-03-16 14:15:45,265 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.25s
+2026-03-16 14:15:45,295 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.28s
+2026-03-16 14:15:45,327 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.32s
+2026-03-16 14:15:45,363 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.35s
+2026-03-16 14:15:45,395 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.38s
+2026-03-16 14:15:45,427 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.42s
+2026-03-16 14:15:45,459 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.45s
+2026-03-16 14:15:45,491 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.48s
+2026-03-16 14:15:45,523 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.51s
+2026-03-16 14:15:45,555 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.54s
+2026-03-16 14:15:45,596 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.58s
+2026-03-16 14:15:45,626 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.61s
+2026-03-16 14:15:45,657 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.65s
+2026-03-16 14:15:45,689 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.68s
+2026-03-16 14:15:45,720 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.71s
+2026-03-16 14:15:45,758 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.75s
+2026-03-16 14:15:45,788 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.78s
+2026-03-16 14:15:45,821 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.81s
+2026-03-16 14:15:45,851 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.84s
+2026-03-16 14:15:45,885 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.87s
+2026-03-16 14:15:45,922 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.91s
+2026-03-16 14:15:45,953 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.94s
+2026-03-16 14:15:45,985 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=2.97s
+2026-03-16 14:15:46,015 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.00s
+2026-03-16 14:15:46,048 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.04s
+2026-03-16 14:15:46,087 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.08s
+2026-03-16 14:15:46,114 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.10s
+2026-03-16 14:15:46,147 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.14s
+2026-03-16 14:15:46,180 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.17s
+2026-03-16 14:15:46,210 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.20s
+2026-03-16 14:15:46,249 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.24s
+2026-03-16 14:15:46,280 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.27s
+2026-03-16 14:15:46,311 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.30s
+2026-03-16 14:15:46,344 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.33s
+2026-03-16 14:15:46,376 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.36s
+2026-03-16 14:15:46,413 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.40s
+2026-03-16 14:15:46,443 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.43s
+2026-03-16 14:15:46,475 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.46s
+2026-03-16 14:15:46,507 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.50s
+2026-03-16 14:15:46,546 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.53s
+2026-03-16 14:15:46,575 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.56s
+2026-03-16 14:15:46,608 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.60s
+2026-03-16 14:15:46,640 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.63s
+2026-03-16 14:15:46,671 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.66s
+2026-03-16 14:15:46,709 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.70s
+2026-03-16 14:15:46,740 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.73s
+2026-03-16 14:15:46,772 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.76s
+2026-03-16 14:15:46,804 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.79s
+2026-03-16 14:15:46,836 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.82s
+2026-03-16 14:15:46,873 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.86s
+2026-03-16 14:15:46,903 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.89s
+2026-03-16 14:15:46,937 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.93s
+2026-03-16 14:15:46,968 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.96s
+2026-03-16 14:15:47,000 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=3.99s
+2026-03-16 14:15:47,038 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.03s
+2026-03-16 14:15:47,067 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.06s
+2026-03-16 14:15:47,099 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.09s
+2026-03-16 14:15:47,131 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.12s
+2026-03-16 14:15:47,166 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.15s
+2026-03-16 14:15:47,201 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.19s
+2026-03-16 14:15:47,231 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.22s
+2026-03-16 14:15:47,265 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.25s
+2026-03-16 14:15:47,295 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.28s
+2026-03-16 14:15:47,328 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.32s
+2026-03-16 14:15:47,364 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.35s
+2026-03-16 14:15:47,395 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.38s
+2026-03-16 14:15:47,427 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.42s
+2026-03-16 14:15:47,459 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.45s
+2026-03-16 14:15:47,491 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.48s
+2026-03-16 14:15:47,529 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.52s
+2026-03-16 14:15:47,560 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.55s
+2026-03-16 14:15:47,591 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.58s
+2026-03-16 14:15:47,623 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.61s
+2026-03-16 14:15:47,656 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.64s
+2026-03-16 14:15:47,694 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.68s
+2026-03-16 14:15:47,724 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.71s
+2026-03-16 14:15:47,757 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.75s
+2026-03-16 14:15:47,789 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.78s
+2026-03-16 14:15:47,821 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.81s
+2026-03-16 14:15:47,856 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.84s
+2026-03-16 14:15:47,890 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.88s
+2026-03-16 14:15:47,921 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.91s
+2026-03-16 14:15:47,954 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.94s
+2026-03-16 14:15:47,989 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=4.98s
+2026-03-16 14:15:48,019 [INFO] [EXIT] Q 鍵觸發，key=113, frame=141, elapsed=5.0s
+2026-03-16 14:15:48,023 [INFO] 程式結束
+2026-03-16 14:20:39,436 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:20:39,439 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:20:39,439 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:20:39,454 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:20:39,499 [INFO] Qt 事件佇列已清空
+2026-03-16 14:20:40,201 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:20:40,228 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:20:40,339 [INFO] YOLOv8 預熱完成
+2026-03-16 14:20:40,761 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.42s
+2026-03-16 14:20:40,776 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.44s
+2026-03-16 14:20:40,810 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.47s
+2026-03-16 14:20:40,847 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.51s
+2026-03-16 14:20:40,879 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.54s
+2026-03-16 14:20:40,910 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.57s
+2026-03-16 14:20:40,941 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.60s
+2026-03-16 14:20:40,974 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.64s
+2026-03-16 14:20:41,011 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.67s
+2026-03-16 14:20:41,042 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.70s
+2026-03-16 14:20:41,073 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.73s
+2026-03-16 14:20:41,106 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.77s
+2026-03-16 14:20:41,142 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.80s
+2026-03-16 14:20:41,173 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.83s
+2026-03-16 14:20:41,205 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.87s
+2026-03-16 14:20:41,238 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.90s
+2026-03-16 14:20:41,270 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.93s
+2026-03-16 14:20:41,306 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.97s
+2026-03-16 14:20:41,337 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.00s
+2026-03-16 14:20:41,372 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.03s
+2026-03-16 14:20:41,403 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.06s
+2026-03-16 14:20:41,436 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.10s
+2026-03-16 14:20:41,471 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.13s
+2026-03-16 14:20:41,505 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.17s
+2026-03-16 14:20:41,535 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.20s
+2026-03-16 14:20:41,568 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.23s
+2026-03-16 14:20:41,597 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.26s
+2026-03-16 14:20:41,633 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.29s
+2026-03-16 14:20:41,665 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.33s
+2026-03-16 14:20:41,697 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.36s
+2026-03-16 14:20:41,730 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.39s
+2026-03-16 14:20:41,761 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.42s
+2026-03-16 14:20:41,797 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.46s
+2026-03-16 14:20:41,829 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.49s
+2026-03-16 14:20:41,862 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.52s
+2026-03-16 14:20:41,896 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.56s
+2026-03-16 14:20:41,925 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.59s
+2026-03-16 14:20:41,961 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.62s
+2026-03-16 14:20:41,994 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.65s
+2026-03-16 14:20:42,027 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.69s
+2026-03-16 14:20:42,058 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.72s
+2026-03-16 14:20:42,089 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.75s
+2026-03-16 14:20:42,125 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.79s
+2026-03-16 14:20:42,157 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.82s
+2026-03-16 14:20:42,189 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.85s
+2026-03-16 14:20:42,223 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.88s
+2026-03-16 14:20:42,253 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.91s
+2026-03-16 14:20:42,289 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.95s
+2026-03-16 14:20:42,322 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.98s
+2026-03-16 14:20:42,357 [INFO] [EXIT] Q 鍵觸發，key=113, frame=50, elapsed=2.0s
+2026-03-16 14:20:42,360 [INFO] 程式結束
+2026-03-16 14:49:11,864 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:49:11,866 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:49:11,867 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:49:20,877 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:49:20,879 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:49:20,879 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:49:20,906 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:49:20,959 [INFO] Qt 事件佇列已清空
+2026-03-16 14:49:21,666 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:49:21,694 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:49:21,836 [INFO] YOLOv8 預熱完成
+2026-03-16 14:49:22,268 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.43s
+2026-03-16 14:49:22,345 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.51s
+2026-03-16 14:49:22,405 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.57s
+2026-03-16 14:49:22,473 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.64s
+2026-03-16 14:49:22,537 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.70s
+2026-03-16 14:49:22,602 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.77s
+2026-03-16 14:49:22,669 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.83s
+2026-03-16 14:49:22,733 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.90s
+2026-03-16 14:49:22,802 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=0.97s
+2026-03-16 14:49:22,866 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.03s
+2026-03-16 14:49:22,931 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.09s
+2026-03-16 14:49:22,998 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.16s
+2026-03-16 14:49:23,062 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.23s
+2026-03-16 14:49:23,131 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.29s
+2026-03-16 14:49:23,197 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.36s
+2026-03-16 14:49:23,264 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.43s
+2026-03-16 14:49:23,330 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.49s
+2026-03-16 14:49:23,391 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.55s
+2026-03-16 14:49:23,458 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.62s
+2026-03-16 14:49:23,523 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.69s
+2026-03-16 14:49:23,586 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.75s
+2026-03-16 14:49:23,655 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.82s
+2026-03-16 14:49:23,718 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.88s
+2026-03-16 14:49:23,786 [WARNING] [WARMUP] 忽略雜訊按鍵 key=118 elapsed=1.95s
+2026-03-16 14:50:48,504 [INFO] API /start
+2026-03-16 14:50:51,320 [INFO] 計數重設完成
+2026-03-16 14:51:34,597 [INFO] ID 1: IN  total_in=1
+2026-03-16 14:51:34,923 [INFO] ID 1: OUT total_out=1
+2026-03-16 14:51:48,291 [INFO] ID 3: IN  total_in=2
+2026-03-16 14:51:51,055 [INFO] ID 3: OUT total_out=2
+2026-03-16 14:52:01,431 [INFO] ID 5: IN  total_in=3
+2026-03-16 14:52:05,107 [INFO] ID 8: IN  total_in=4
+2026-03-16 14:52:13,822 [INFO] ID 9: IN  total_in=5
+2026-03-16 14:52:14,426 [INFO] ID 9: OUT total_out=3
+2026-03-16 14:52:40,954 [INFO] ID 9: IN  total_in=6
+2026-03-16 14:52:50,147 [INFO] ID 11: IN  total_in=7
+2026-03-16 14:52:50,704 [INFO] ID 11: OUT total_out=4
+2026-03-16 14:53:15,854 [INFO] API /reset
+2026-03-16 14:53:15,867 [INFO] 計數重設完成
+2026-03-16 14:53:28,928 [INFO] ID 11: IN  total_in=1
+2026-03-16 14:53:38,697 [INFO] ID 13: IN  total_in=2
+2026-03-16 14:53:39,343 [INFO] ID 13: OUT total_out=1
+2026-03-16 14:54:02,643 [INFO] ID 14: IN  total_in=3
+2026-03-16 14:54:03,041 [INFO] ID 14: OUT total_out=2
+2026-03-16 14:54:08,592 [INFO] ID 16: IN  total_in=4
+2026-03-16 14:54:09,583 [INFO] ID 16: OUT total_out=3
+2026-03-16 14:54:38,624 [INFO] API /stop
+2026-03-16 14:54:39,616 [INFO] API /stop
+2026-03-16 14:54:55,207 [INFO] API /reset
+2026-03-16 14:54:55,230 [INFO] 計數重設完成
+2026-03-16 14:55:51,095 [INFO] [EXIT] Q 鍵觸發，key=113, frame=9925, elapsed=389.3s
+2026-03-16 14:55:51,099 [INFO] 程式結束
+2026-03-16 14:56:02,146 [INFO] InfluxDB 連接：http://localhost:8086
+2026-03-16 14:56:02,148 [INFO] FastAPI 啟動  http://0.0.0.0:8000
+2026-03-16 14:56:02,148 [INFO] 端點: POST /start  POST /stop  POST /reset  GET /status
+2026-03-16 14:56:02,165 [INFO] X11 視窗就緒（第 1 次嘗試）
+2026-03-16 14:56:02,209 [INFO] Qt 事件佇列已清空
+2026-03-16 14:56:02,921 [INFO] 攝影機就緒（第 1 次嘗試）
+2026-03-16 14:56:02,950 [INFO] 載入模型：/app/yolov8n.pt
+2026-03-16 14:56:03,042 [INFO] YOLOv8 預熱完成
+2026-03-16 14:56:03,467 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.43s
+2026-03-16 14:56:03,515 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.47s
+2026-03-16 14:56:03,584 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.54s
+2026-03-16 14:56:03,648 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.61s
+2026-03-16 14:56:03,717 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.67s
+2026-03-16 14:56:03,778 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.74s
+2026-03-16 14:56:03,849 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.81s
+2026-03-16 14:56:03,912 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.87s
+2026-03-16 14:56:03,977 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=0.93s
+2026-03-16 14:56:04,044 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.00s
+2026-03-16 14:56:04,108 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.07s
+2026-03-16 14:56:04,178 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.14s
+2026-03-16 14:56:04,241 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.20s
+2026-03-16 14:56:04,304 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.26s
+2026-03-16 14:56:04,375 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.33s
+2026-03-16 14:56:04,436 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.39s
+2026-03-16 14:56:04,504 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.46s
+2026-03-16 14:56:04,567 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.53s
+2026-03-16 14:56:04,631 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.59s
+2026-03-16 14:56:04,698 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.66s
+2026-03-16 14:56:04,764 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.72s
+2026-03-16 14:56:04,830 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.79s
+2026-03-16 14:56:04,892 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.85s
+2026-03-16 14:56:04,958 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.92s
+2026-03-16 14:56:05,028 [WARNING] [WARMUP] 忽略雜訊按鍵 key=113 elapsed=1.99s
+2026-03-16 14:56:05,090 [INFO] [EXIT] Q 鍵觸發，key=113, frame=51, elapsed=2.0s
+2026-03-16 14:56:05,094 [INFO] 程式結束
